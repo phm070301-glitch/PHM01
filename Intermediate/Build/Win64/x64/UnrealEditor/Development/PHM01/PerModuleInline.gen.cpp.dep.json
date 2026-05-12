@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\ue5_projects\\phm01\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\phm01\\permoduleinline.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\ue5_projects\\phm01\\intermediate\\build\\win64\\x64\\phm01editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\ue5_projects\\phm01\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\phm01\\definitions.phm01.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

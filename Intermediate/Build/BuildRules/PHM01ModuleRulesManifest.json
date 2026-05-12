@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\UE5_Projects\\PHM01\\Source\\PHM01\\PHM01.Build.cs",
+		"C:\\UE5_Projects\\PHM01\\Source\\PHM01.Target.cs",
+		"C:\\UE5_Projects\\PHM01\\Source\\PHM01Editor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
