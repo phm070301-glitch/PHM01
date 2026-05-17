@@ -11,6 +11,7 @@
     <None Include="..\..\Source\PHM01Editor.Target.cs">
       <Filter>Source</Filter>
     </None>
+    <None Include="..\..\.vsconfig" />
     <Filter Include="Config">
       <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
     </Filter>
@@ -37,6 +38,18 @@
     </ClCompile>
     <ClCompile Include="..\..\Source\PHM01\PHM01.h">
       <Filter>Source\PHM01</Filter>
+    </ClCompile>
+    <Filter Include="Source\PHM01\Private">
+      <UniqueIdentifier>{5D3D9E0F-1CB7-311A-B74D-0DBA8CDD606F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PHM01\Private\Item.cpp">
+      <Filter>Source\PHM01\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\PHM01\Public">
+      <UniqueIdentifier>{E2FC8EED-F374-349F-871A-157970819C6D}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\PHM01\Public\Item.h">
+      <Filter>Source\PHM01\Public</Filter>
     </ClCompile>
   </ItemGroup>
 </Project>
