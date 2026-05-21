@@ -7,7 +7,14 @@
 /IGNORE:4221
 /NODEFAULTLIB
 "C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\PHM01Editor\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\Item.gen.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\PHM01.init.gen.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\SpartaCharacter.gen.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\SpartaGameMode.gen.cpp.obj"
 "C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\PHM01.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\Item.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\SpartaCharacter.cpp.obj"
+"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\SpartaGameMode.cpp.obj"
 "C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\PerModuleInline.gen.cpp.obj"
 "C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\Default.rc2.res"
 /OUT:"C:\UE5_Projects\PHM01\Intermediate\Build\Win64\x64\UnrealEditor\Development\PHM01\UnrealEditor-PHM01.lib"

@@ -45,10 +45,28 @@
     <ClCompile Include="..\..\Source\PHM01\Private\Item.cpp">
       <Filter>Source\PHM01\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Private\SpartaCharacter.cpp">
+      <Filter>Source\PHM01\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Private\SpartaGameMode.cpp">
+      <Filter>Source\PHM01\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Private\SpartaPlayerController.cpp">
+      <Filter>Source\PHM01\Private</Filter>
+    </ClCompile>
     <Filter Include="Source\PHM01\Public">
       <UniqueIdentifier>{E2FC8EED-F374-349F-871A-157970819C6D}</UniqueIdentifier>
     </Filter>
     <ClCompile Include="..\..\Source\PHM01\Public\Item.h">
+      <Filter>Source\PHM01\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Public\SpartaCharacter.h">
+      <Filter>Source\PHM01\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Public\SpartaGameMode.h">
+      <Filter>Source\PHM01\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Public\SpartaPlayerController.h">
       <Filter>Source\PHM01\Public</Filter>
     </ClCompile>
   </ItemGroup>
