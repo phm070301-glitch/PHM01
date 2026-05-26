@@ -48,6 +48,9 @@
     <ClCompile Include="..\..\Source\PHM01\Private\SpartaCharacter.cpp">
       <Filter>Source\PHM01\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Private\SpartaEnemy.cpp">
+      <Filter>Source\PHM01\Private</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\PHM01\Private\SpartaGameMode.cpp">
       <Filter>Source\PHM01\Private</Filter>
     </ClCompile>
@@ -61,6 +64,9 @@
       <Filter>Source\PHM01\Public</Filter>
     </ClCompile>
     <ClCompile Include="..\..\Source\PHM01\Public\SpartaCharacter.h">
+      <Filter>Source\PHM01\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\PHM01\Public\SpartaEnemy.h">
       <Filter>Source\PHM01\Public</Filter>
     </ClCompile>
     <ClCompile Include="..\..\Source\PHM01\Public\SpartaGameMode.h">
